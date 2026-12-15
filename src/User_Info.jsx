@@ -7,7 +7,8 @@ const handle_change =(edit)=>{
 }
 
     return (
-        <div>
+        <div className='app-container'>
+            
             <ul>
                 <li>Name: {name}</li>
                 <li>Age: {age}</li>

@@ -1,4 +1,7 @@
 import React, { useEffect, useState } from 'react';
+import "./User_Info.css";
+import "./Guest.css";
+
 
 const User_Componet = () => {
 
@@ -35,16 +38,16 @@ const User_Componet = () => {
     },[age]);
     
     return (
-        <div>
+        <div className='user-container'>
             
-            <h1>UserComponet</h1>
-            <button className='btn btn-primary'  onClick={()=> setAge((prev)=> prev +1)}>
+            <h1 className='user-title'>UserComponet</h1>
+            <button className='user-btn'  onClick={()=> setAge((prev)=> prev +1)}>
                 Change Age
 
             </button>
-            <ul>
+            <ul className='user-info'>
                 <li>Name: Kamran</li>
-                <li>Age: {age}</li>
+                <li>Age: <span className='user-age'>{age}</span></li>
                 <li>Email: Kamranehabibi@Gmail.com</li>
             </ul>
             

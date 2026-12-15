@@ -1,10 +1,11 @@
 import React from 'react';
+import './Guest.css';
 
 const Guest_Componet = () => {
     return (
-        <div>
-            <h1>Guest Componet</h1>
-            <p>Please Login To See Your Information !</p>
+        <div className='guest-container'>
+            <h1 className='guest-title'>Guest Componet</h1>
+            <p className='guest-message'>Please Login To See Your Information !</p>
         </div>
     );
 };
