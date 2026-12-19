@@ -28,7 +28,7 @@ const Users_list = () => {
     
     return (
         <div>
-            <input type="text" value={search} onChange={(e)=> searchBox(e.target.value)} placeholder='Type To Search' />
+            <input type="text" data-bs-toggle='modal' className='btn btn-primary' value={search} onChange={(e)=> searchBox(e.target.value)} placeholder='Type To Search' />
 
             
             {filterUser.map((user)=>(

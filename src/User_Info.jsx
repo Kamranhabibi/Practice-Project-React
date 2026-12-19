@@ -15,7 +15,7 @@ const handle_change =(edit)=>{
                 <li>Phone: {phone}</li>
                  <li>
                  <button onClick={handle_delete} type="button" class="btn btn-danger">Delete</button>
-                 <input onChange={handle_change} type="text" class="btn btn-sucsses" placeholder='wright text'/>
+                 <input onChange={handle_change} type="text" class="btn btn-secondary" placeholder='wright text'/>
                  
                  </li>
                 
